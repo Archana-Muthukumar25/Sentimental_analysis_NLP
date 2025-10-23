@@ -1,0 +1,8 @@
+streamlit
+joblib
+pandas
+nltk
+matplotlib
+seaborn
+wordcloud
+scikit-learn
